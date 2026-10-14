@@ -41,4 +41,8 @@ git init
 git remote add https://github.com/someone/example.git
 git add README.md
 git commit -m "first commit"
+git push origin main
 ```
+
+# Important Notes
+Remember to replace the words *example* and *someone* by your repository name and GitHub username respectively.
