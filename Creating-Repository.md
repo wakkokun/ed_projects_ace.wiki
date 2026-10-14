@@ -38,12 +38,12 @@ ssh -T git@github.com
 ```bash
 git init example && cd example
 echo "example" >> README.md
-hub create
 git branch -m main
-git remote add origin git@github.com:someone/example.git
+git remote add origin https://github.com/someone/example.git
 git add README.md
 git commit -m "first commit"
-git push origin main
+hub create
+git push -u origin HEAD
 ```
 
 # Important Notes
