@@ -5,15 +5,15 @@ Using linux Bash, git package, OpenSSH Client and GitHub.
 ```bash
 # Debian/Ubuntu
 sudo apt update && sudo apt upgrade -y
-sudo apt install -y git openssh-client
+sudo apt install -y git openssh-client xclip
 
 # Fedora
 sudo dnf update --refresh && sudo dnf upgrade -y
-sudo dnf install -y git openssh-client
+sudo dnf install -y git openssh-client xclip
 
 # Arch Linux
 sudo pacman -Syyu
-sudo pacman -Sy --needed git openssh
+sudo pacman -Sy --needed git openssh xclip
 ```
 
 * **Editing local SSH Config**
@@ -23,6 +23,13 @@ ssh-add ~/.ssh/id_ed25519
 
 * **Adding key to GitHub Account**
 ```bash
+xclip -sel clip < ~/.ssh/id_ed25519.pub
+```
+Then add it to your GitHub account settings by the SSH keys feature (It's recommended to use a name that describes the device assigned to that key).
+
+* **Test SSH Connection**
+```bash
+ssh -T git@github.com
 
 ```
 
