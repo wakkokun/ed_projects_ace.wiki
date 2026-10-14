@@ -29,7 +29,7 @@ echo "example" >> README.md
 git branch -m main
 git add README.md
 git commit -m "first commit"
-gh repo create example --public --source=.
+gh repo create example --public
 git push -u origin main
 ```
 
