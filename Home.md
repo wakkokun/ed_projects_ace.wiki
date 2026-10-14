@@ -14,7 +14,7 @@ The Wiki pages are listed in an index below this paragraph.
 * **[Framework Setup and Customization](https://github/wakkokun)**
 
 ## Product Design and Productivity
-* **[High Maintainability Designing]**
-* **[Core and Future Feature Planning]**
+* **[High Maintainability Designing](https://github/wakkokun)**
+* **[Core and Future Feature Planning](https://github/wakkokun)**
 * **[Project Creation and Sprints](https://github/wakkokun)**
 * **[Best Productivity Practices](https://github/wakkokun)**
