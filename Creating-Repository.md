@@ -40,7 +40,7 @@ mkdir example && cd example
 echo "example" >> README.md
 git init
 git branch -m main
-git remote add https://github.com/someone/example.git
+git remote add origin https://github.com/someone/example.git
 git add README.md
 git commit -m "first commit"
 git push origin main
