@@ -1,5 +1,5 @@
 # Creating Repository
-Using linux Bash, git package, OpenSSH Client and GitHub.
+Using linux Bash, git and gh packages.
 
 * **Dependency Installing**
 ```bash
