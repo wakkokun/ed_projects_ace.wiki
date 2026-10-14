@@ -39,11 +39,9 @@ ssh -T git@github.com
 git init example && cd example
 echo "example" >> README.md
 git branch -m main
-git remote add origin https://github.com/someone/example.git
 git add README.md
 git commit -m "first commit"
-hub create
-git push -u origin HEAD
+gh repo create example --public --source=. --remote=origin --push
 ```
 
 # Important Notes
