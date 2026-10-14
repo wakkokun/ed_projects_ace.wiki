@@ -6,7 +6,7 @@ The Wiki pages are listed in an index below this paragraph.
 **Note: It is recommended to begin with the index's top wiki page by clicking the respective hyperlink.**
 
 ## Basic Git Usage
-* **[Repository Creation](https://github.com/wakkokun/ed_projects_ace/wiki/Repository-Creationhttps://github.com/wakkokun/ed_projects_ace/wiki/Creating-Repository)**
+* **[Repository Creation](https://github.com/wakkokun/ed_projects_ace/wiki/Repository-Creation)**
 * **[Repository Clonation](https://github/wakkokun)**
 
 ## Dependencies and Frameworks
