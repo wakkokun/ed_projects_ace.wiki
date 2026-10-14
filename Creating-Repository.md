@@ -13,12 +13,16 @@ sudo dnf install -y git openssh-client
 
 # Arch Linux
 sudo pacman -Syyu
-sudo pacman -Sy git openssh
+sudo pacman -Sy --needed git openssh
 ```
 
-* **Setting Up SSH**
+* **Editing local SSH Config**
 ```bash
-mkdir -p ~/.ssh
+ssh-keygen -t ed25519 -b 256
+ssh-add ~/.ssh/id_ed25519
+
+* **Adding key to GitHub Account**
+```bash
 
 ```
 
