@@ -5,34 +5,22 @@ Using linux Bash, git package, OpenSSH Client and GitHub.
 ```bash
 # Debian/Ubuntu
 sudo apt update && sudo apt upgrade -y
-sudo apt install -y git hub openssh-client xclip
+sudo apt install -y git gh
 
 # Fedora
 sudo dnf update --refresh && sudo dnf upgrade -y
-sudo dnf install -y git hub openssh-client xclip
+sudo dnf install -y git gh
 
 # Arch Linux
 sudo pacman -Syyu
-sudo pacman -Sy --needed git hub openssh xclip
+sudo pacman -Sy --needed git gh
 ```
 
-* **Editing local SSH Config**
+* **Loggging in to GitHub**
 ```bash
-ssh-keygen -t ed25519 -b 256
-ssh-add ~/.ssh/id_ed25519
+gh auth login
 ```
-
-* **Adding key to GitHub Account**
-```bash
-xclip -sel clip < ~/.ssh/id_ed25519.pub
-```
-Then add it to your GitHub account settings by the SSH keys feature (It's recommended to use a name that describes the device assigned to that key).
-
-* **Test SSH Connection**
-```bash
-ssh -T git@github.com
-
-```
+Then you should follow the steps of the assistant and specify the use of HTTPS protocol (this will ask to open a link with a web browser and put a code shown in the command line).
 
 * **Create Repository**
 ```bash
@@ -41,9 +29,9 @@ echo "example" >> README.md
 git branch -m main
 git add README.md
 git commit -m "first commit"
-gh repo create example --public --source=. --remote=origin
+gh repo create example --public --source=
 git push -u origin main
 ```
 
 # Important Notes
-Remember to replace the words *example* and *someone* by your repository name and GitHub username respectively.
+Remember to replace the word *example* by your repository name.
