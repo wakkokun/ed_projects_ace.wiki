@@ -5,15 +5,15 @@ Using linux Bash, git package, OpenSSH Client and GitHub.
 ```bash
 # Debian/Ubuntu
 sudo apt update && sudo apt upgrade -y
-sudo apt install -y git openssh-client xclip
+sudo apt install -y git hub openssh-client xclip
 
 # Fedora
 sudo dnf update --refresh && sudo dnf upgrade -y
-sudo dnf install -y git openssh-client xclip
+sudo dnf install -y git hub openssh-client xclip
 
 # Arch Linux
 sudo pacman -Syyu
-sudo pacman -Sy --needed git openssh xclip
+sudo pacman -Sy --needed git hub openssh xclip
 ```
 
 * **Editing local SSH Config**
@@ -36,9 +36,9 @@ ssh -T git@github.com
 
 * **Create Repository**
 ```bash
-mkdir example && cd example
+git init example && cd example
 echo "example" >> README.md
-git init
+hub create
 git branch -m main
 git remote add origin git@github.com:someone/example.git
 git add README.md
