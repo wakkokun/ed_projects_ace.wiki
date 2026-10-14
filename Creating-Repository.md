@@ -36,12 +36,13 @@ ssh -T git@github.com
 
 * **Create Repository**
 ```bash
-git init example && cd example
+cd example && git init
 echo "example" >> README.md
 git branch -m main
 git add README.md
 git commit -m "first commit"
-gh repo create example --public --source=. --remote=origin --push
+gh repo create example --public --source=. --remote=origin
+git push -u origin main
 ```
 
 # Important Notes
