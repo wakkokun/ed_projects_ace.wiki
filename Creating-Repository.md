@@ -20,6 +20,7 @@ sudo pacman -Sy --needed git openssh xclip
 ```bash
 ssh-keygen -t ed25519 -b 256
 ssh-add ~/.ssh/id_ed25519
+```
 
 * **Adding key to GitHub Account**
 ```bash
