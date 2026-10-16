@@ -20,5 +20,5 @@ sudo pacman -Sy --needed git
 git clone https://github.com/someone/example.git
 ```
 
-# Important Notes
+## Important Notes
 Remember to replace the words *example* and *someone* the repository name and it's owner username respectively.
