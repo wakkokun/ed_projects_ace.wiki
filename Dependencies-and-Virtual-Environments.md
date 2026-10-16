@@ -15,4 +15,4 @@ Dependencies in this method are handled manually, if our project is new it's the
 pip3 install <dependency>
 ```
 
-**Remember to replace** `<dependency>` **with the actual dependency of your code**
+**Remember to replace `<dependency>` with the actual dependency of your code**
