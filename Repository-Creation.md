@@ -20,7 +20,7 @@ sudo pacman -Sy --needed git gh
 ```bash
 gh auth login
 ```
-Then you should follow the steps of the assistant and specify the use of HTTPS protocol (this will ask to open a link with a web browser and put a code shown in the command line).
+Then you should follow the steps of the assistant and specify the use of HTTPS protocol (this will ask to open a link with a web browser and put the verification code shown in the command line).
 
 * **Create Repository**
 ```bash
