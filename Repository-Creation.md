@@ -1,5 +1,5 @@
 # Creating Repository
-Using linux Bash, git and gh packages.
+This tutorial will use Linux Bash, git and gh packages. However, you can use any other command line interface compatible with Git and GitHub tools, if you don't mind searching about the dependency installing process for this tutorial.
 
 * **Dependency Installing**
 ```bash
