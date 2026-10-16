@@ -1,7 +1,7 @@
 # Creating Repository
 This tutorial will use Linux Bash, git and gh packages. However, you can use any other command line interface compatible with Git and GitHub tools, if you don't mind searching about the dependency installing process for this tutorial.
 
-* **Dependency Installing**
+## 1. Dependency Installing
 ```bash
 # Debian/Ubuntu
 sudo apt update && sudo apt upgrade -y
@@ -16,13 +16,13 @@ sudo pacman -Syyu
 sudo pacman -Sy --needed git gh
 ```
 
-* **Loggging in to GitHub**
+## 2. Loggging in to GitHub
 ```bash
 gh auth login
 ```
 Then you should follow the steps of the assistant and specify the use of HTTPS protocol (this will ask to open a link with a web browser and put the verification code shown in the command line).
 
-* **Create Repository**
+## 3. Create Repository
 ```bash
 cd example && git init
 echo "example" >> README.md
