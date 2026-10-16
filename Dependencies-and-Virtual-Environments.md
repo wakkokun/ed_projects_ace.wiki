@@ -11,11 +11,11 @@ Dependencies in this method are handled manually, if our project is new it's the
 pip3 install <dependency>
 ```
 
-*Remember to replace `<dependency>` with the actual dependency of your code.*
-
 #### Predefined Install
 In this method dependencies are handled *semi-automatically*, this means you will need a file that tells **pip3** what are the dependencies and results in higher predictability as well as reduced human error.
 
 ```bash
 pip3 install -e .
 ```
+
+### 
