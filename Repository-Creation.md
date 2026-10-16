@@ -32,5 +32,5 @@ gh repo create example --public
 git push -u origin main
 ```
 
-# Important Notes
+## Important Notes
 Remember to replace the word *example* by your repository name.
