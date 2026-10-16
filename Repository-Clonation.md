@@ -1,4 +1,3 @@
-# Creating Repository
 This tutorial will use Linux Bash and git package. However, you can use any other command line interface compatible with the Git tool, if you don't mind searching about the dependency installing process for this tutorial.
 
 ## 1. **Dependency Installing**
