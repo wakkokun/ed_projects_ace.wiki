@@ -1,13 +1,13 @@
 # Welcome to a Software Development Wiki!
 This Wiki explores about basic version control of the popular tool **Git**, dependency managing and framework customization as well as maintainability and scalability oriented product design, finishing with productivity optimization.
 
-The Wiki pages are listed in an index below this paragraph.
+The wiki pages are listed in an index below this paragraph.
 
 **Note: It is recommended to begin with the index's top wiki page by clicking the respective hyperlink.**
 
 ## Basic Git Usage
 * **[Repository Creation](https://github.com/wakkokun/ed_projects_ace/wiki/Repository-Creation)**
-* **[Repository Clonation](https://github/wakkokun)**
+* **[Repository Clonation](https://github.com/wakkokun/ed_projects_ace/wiki/Repository-Clonation)**
 
 ## Dependencies and Frameworks
 * **[Dependencies and Virtual Environments](https://github.com/wakkokun/ed_projects_ace/wiki/Dependencies-and-Virtual-Environments)**
