@@ -10,5 +10,10 @@ Before diving into customizing `pallets/flask`, there will be listed the set of 
 ## Framework Setup
 As previously mentioned, `pallets/flask` will used as a demonstration. The setup of this framework will be shown on this part of the tutorial.
 
+Before cloning pallets flask, I would like to recommend that all the cloning of tools is done inside the `~/Downloads` directory, as it is easier to delete cloning without deleting personal data if anything goes wrong. 
 
 #### Cloning `pallets/flask`
+To clone this framework GitHub repository you can run the following command:
+```bash
+git clone https://github.com/pallets/flask.git
+```
