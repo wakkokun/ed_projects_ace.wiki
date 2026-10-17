@@ -18,7 +18,7 @@ To clone this framework GitHub repository you can run the following command:
 git clone https://github.com/pallets/flask.git
 ```
 
-### `pallets/flask` Setup
+### Setting Up `pallets/flask`
 Before handling `pallets/flask` dependencies, it is recommended to create a Python3 VEnv to avoid a *dependency hell*.
 
 Use the following commands to create a VEnv inside flask cloned directory:
