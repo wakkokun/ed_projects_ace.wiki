@@ -10,7 +10,7 @@ The Wiki pages are listed in an index below this paragraph.
 * **[Repository Clonation](https://github/wakkokun)**
 
 ## Dependencies and Frameworks
-* **[Dependencies and Virtual Environments](https://github/wakkokun)**
+* **[Dependencies and Virtual Environments](https://github.com/wakkokun/ed_projects_ace/wiki/Dependencies-and-Virtual-Environments)**
 * **[Framework Setup and Customization](https://github/wakkokun)**
 
 ## Product Design and Productivity
