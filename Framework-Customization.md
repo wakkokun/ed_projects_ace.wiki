@@ -9,6 +9,8 @@ The tools used in this tutorial are listed right below:
 ## Adding Custom Blog Title
 First of all, `pallets/flask` has to be already installed in a VEnv to begin with the steps of this tutorial, i will leave a `pallets/flask` setting up tutorial on this [link](https://github.com/wakkokun/ed_projects_ace.git).
 
+
+### Editing Blog
 To add a custom title in the Flask blog home page, in this scenario is located in `<flask-cloned-dir>/examples/tutorial/flaskr/templates/base.html`, we will have to edit the mentioned file.
 
 ```html
