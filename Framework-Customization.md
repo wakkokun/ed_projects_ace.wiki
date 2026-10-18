@@ -25,4 +25,6 @@ To add a custom title in the Flask blog home page, in this scenario is located i
 
 <!-- To this -->
 <h1><a href="{{ url_for('index') }}">CUSTOM HEADER TITLE</a></h1>
+
+
 ```
