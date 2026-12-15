@@ -1,4 +1,4 @@
-This document will dive into original original problem definition, design brainstorm, functional feature definition.
+This document will dive into original problem definition, design brainstorm, functional feature definition.
 
 **[NOTE] This is featured on the wiki's home page due to it's importance for optimal and long term design.**
 
