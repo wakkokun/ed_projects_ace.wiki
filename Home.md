@@ -15,7 +15,7 @@ The wiki pages are listed in an index below this paragraph.
 * **[Framework Customization](https://github.com/wakkokun/ed_projects_ace/wiki/Framework-Customization)**
 
 ## Product Design and Productivity
-* **[High Maintainability Designing](https://github/wakkokun)**
-* **[Core and Future Feature Planning](https://github/wakkokun)**
+* **[Feature Design - Part 1](https://github/wakkokun)**
+* **[Feature Design - Part 2](https://github/wakkokun)**
 * **[Project Creation and Sprints](https://github/wakkokun)**
 * **[Best Productivity Practices](https://github/wakkokun)**
