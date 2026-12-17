@@ -12,5 +12,5 @@ Add an issue on the board's first column to begin planning your sprints.
 # 4. Roadmap
 Add a new roadmap view to define the start and target date for each issue.
 
-5. Classify Issues
+# 5. Classify Issues
 Go to the issues tab, label options and create labels for priority and sprint number. Finally, go to the previously created issue and add the created label.
