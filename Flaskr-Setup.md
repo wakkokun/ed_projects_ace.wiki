@@ -3,7 +3,7 @@
 git clone https://github.com/pallets/flask.git
 ```
 
-# Set up `pallets/flask`
+# Setup `venv`
 **Run these commands on the repository root path.**
 ```bash
 cd flask
