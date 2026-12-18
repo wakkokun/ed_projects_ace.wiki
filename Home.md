@@ -5,7 +5,7 @@ Learn about **Git**, dependency management, framework and software architecture.
 * **[Repository Clonation](https://github.com/wakkokun/ed_projects_ace/wiki/Feature-Definition)**
 
 ## Dependencies & Frameworks
-* **[Dependencies](https://github.com/wakkokun/ed_projects_ace/wiki/Dependencies-and-Virtual-Environments)**
+* **[Dependencies](https://github.com/wakkokun/ed_projects_ace/wiki/Manage-Repository)**
 * **[Framework Setup](https://github.com/wakkokun/ed_projects_ace/wiki/Framework-Setup)**
 * **[Framework Customization](https://github.com/wakkokun/ed_projects_ace/wiki/Framework-Customization)**
 
