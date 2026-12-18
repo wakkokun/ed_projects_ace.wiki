@@ -1,7 +1,7 @@
 Learn about **Git**, dependency management, framework and software architecture.
 
 ## Basic Git
-* **[Repository Creation](https://github.com/wakkokun/ed_projects_ace/wiki/Repository-Creation)**
+* **[Repository Creation](https://github.com/wakkokun/ed_projects_ace/wiki/Create-Project-Issues-and-Marathon)**
 * **[Repository Clonation](https://github.com/wakkokun/ed_projects_ace/wiki/Repository-Clonation)**
 
 ## Dependencies & Frameworks
